@@ -1,6 +1,6 @@
 #include<SDL3/SDL.h>
 #include<stdbool.h>
-#define TITLE "ZWQSB"
+#define TITLE "Hello World!"
 
 int main() {
     if (!SDL_Init(SDL_INIT_AUDIO | SDL_INIT_VIDEO))
