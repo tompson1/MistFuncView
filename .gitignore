@@ -1,0 +1,38 @@
+# VSCode配置文件 - 让每个开发者自行配置SDL3路径
+.vscode/
+
+# 编译输出
+*.out
+*.o
+*.exe
+*.app
+*.dSYM/
+main
+a.out
+
+# macOS系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows系统文件
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux系统文件
+*~
+.directory
+
+# IDE和编辑器
+.idea/
+*.swp
+*.swo
+*~
+.project
+.cproject
+.settings/
+
+# 调试文件
+*.dSYM/
+*.pdb
